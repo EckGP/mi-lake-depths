@@ -1,0 +1,37 @@
+[
+  {
+    "lake_slug": "houghton_lake",
+    "gnis_id": "00628664",
+    "county_slug": "roscommon",
+    "pdf_filename": "HOUGHTON_LAKE.PDF",
+    "lake_name": "Houghton Lake"
+  },
+  {
+    "lake_slug": "higgins_lake",
+    "gnis_id": "00628219",
+    "county_slug": "roscommon",
+    "pdf_filename": "HIGGINS_LAKE.PDF",
+    "lake_name": "Higgins Lake"
+  },
+  {
+    "lake_slug": "burt_lake",
+    "gnis_id": "01618893",
+    "county_slug": "cheboygan",
+    "pdf_filename": "BURT_LAKE.PDF",
+    "lake_name": "Burt Lake"
+  },
+  {
+    "lake_slug": "mullett_lake",
+    "gnis_id": "00633106",
+    "county_slug": "cheboygan",
+    "pdf_filename": "MULLETT_LAKE.PDF",
+    "lake_name": "Mullett Lake"
+  },
+  {
+    "lake_slug": "hubbard_lake",
+    "gnis_id": "00628741",
+    "county_slug": "alcona",
+    "pdf_filename": "HUBBARD_LAKE.PDF",
+    "lake_name": "Hubbard Lake"
+  }
+]

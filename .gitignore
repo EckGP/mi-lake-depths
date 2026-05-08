@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+
+# Heavy data — re-fetched by scripts on each machine
+data/pdfs/
+data/overlays/
+data/raw/
+data/gnis/
+
+# Pipeline outputs (regenerated)
+logs/
+data/processed/depth_ocr_results.jsonl
+data/processed/depth_llm_results.jsonl
+data/processed/depth_merge_report.json
+data/processed/mi_lakes_unmatched.jsonl
+data/processed/mi_lakes_verified.jsonl
+data/processed/mi_lakes_ocr.jsonl
+
+# OS junk
+.DS_Store
+Thumbs.db

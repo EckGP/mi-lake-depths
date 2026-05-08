@@ -1,0 +1,6 @@
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+pdf2image>=1.17
+pillow>=10.0
+tqdm>=4.66
