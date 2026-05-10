@@ -1,24 +1,44 @@
-# mi-lake-depths
+# mi-lake-depths — TackleAI data extraction pipelines
 
-Extract real `max_depth_ft` from ~2,100 Michigan inland lake bathymetric PDFs using a local vision LLM (Ollama + Qwen2.5-VL). Free, runs on your own GPU, no API keys.
+Local-LLM-driven extraction of MI fishing data for the TackleAI / LureX app.
+Three pipelines, all using Ollama + Qwen2.5-VL on your own GPU. No API keys, no per-request fees.
 
-Pipeline source for **TackleAI / LureX**. Runtime ~2.5–4 hr on an RTX 3070; ~3–5 hr on a 16 GB Apple Silicon Mac.
+| Pipeline | What it extracts | Source | Runtime (RTX 3070) |
+|---|---|---|---|
+| **Lake depths** | `max_depth_ft` per lake | MI DNR archived contour PDFs | ~3–4 hr (~2,700 PDFs) |
+| **Fishery survey** | species, abundance, stocking per lake | MI DNR Status of the Fishery Resource Reports | ~2–3 hr (~459 PDFs) |
+| **Regulations** | statewide species rules + lake exceptions | MI Annual Fishing Guide (one PDF) | ~30 min |
 
 ## Run it on the 3070 PC with one Claude Code prompt
 
-Open Claude Code in any directory on the PC and paste:
+Open Claude Code in any directory on the PC and paste this all-in-one prompt:
 
-> Set up and run the depth extractor from https://github.com/EckGP/mi-lake-depths .
+> Set up and run all three TackleAI extraction pipelines from https://github.com/EckGP/mi-lake-depths .
 > Steps:
 > 1. Clone the repo into the current directory and `cd` into it.
-> 2. Install Ollama if it isn't installed (https://ollama.com/download), make sure `ollama serve` is running, and `ollama pull qwen2.5vl:7b`.
-> 3. Create a Python 3.10+ venv at `.venv`, activate it, install `requirements.txt`. Make sure `poppler` is on PATH (Windows users: download poppler-windows from https://github.com/oschwartz10612/poppler-windows/releases and add its `bin/` to PATH; Linux users: `sudo apt install poppler-utils`).
-> 4. Run `python src/download.py` — this downloads ~2,200 lake PDFs from michigan.gov DNR (~1 GB, takes ~25–30 min). Resumable.
-> 5. Run `python src/extract_depth_llm.py --pilots-only` and report the accuracy on the 5 pilot lakes (Houghton 20', Higgins 135', Burt 75', Mullett 145', Hubbard 85').
-> 6. If 3+ of 5 pilots are within ±15% of expected, run `python src/extract_depth_llm.py` for the full set (~3–4 hr). It's resumable; you can re-run if interrupted.
-> 7. When complete, the output is at `data/processed/depth_llm_results.jsonl`. Tell me the final stats.
+> 2. Install Ollama if not already (https://ollama.com/download). Make sure `ollama serve` is running, and run `ollama pull qwen2.5vl:7b`.
+> 3. Create a Python 3.10+ venv at `.venv`, activate it, install `requirements.txt`. Make sure `poppler` is on PATH (Windows: download poppler-windows from https://github.com/oschwartz10612/poppler-windows/releases and add its `bin/` to PATH; Linux: `sudo apt install poppler-utils`).
+>
+> 4. **Lake depths pipeline (~3–4 hr)**:
+>    - `python src/download.py` — pulls ~2,700 MI DNR lake-contour PDFs (~1 GB, resumable).
+>    - `python src/extract_depth_llm.py --pilots-only` — sanity check on 5 known lakes.
+>    - If 3+ of 5 within ±15% of expected, run full `python src/extract_depth_llm.py`.
+>    - Output: `data/processed/depth_llm_results.jsonl`.
+>
+> 5. **Fishery survey pipeline (~2–3 hr)**:
+>    - `python src/pull_sfr_index.py` — scrapes the MI DNR SFR landing page (459 reports). Fast.
+>    - `python src/download_sfr_pdfs.py` — downloads all 459 PDFs (~few hundred MB).
+>    - `python src/extract_sfr_llm.py` — extracts species/abundance/stocking from each.
+>    - `python src/merge_sfr_results.py` — joins to lake set.
+>    - Outputs: `data/processed/mi_sfr_results.jsonl` (raw) + `data/processed/mi_lake_fishery.json` (merged for app).
+>
+> 6. **Regulations pipeline (~30 min)**:
+>    - `python src/extract_regulations_llm.py` — auto-downloads the 2026 MI Fishing Guide PDF and extracts statewide rules + exceptions per page.
+>    - Output: `data/processed/mi_regulations.json`.
+>
+> 7. When all three complete, report the row counts in each output file. Then tell me where to copy the three result files (`depth_llm_results.jsonl`, `mi_lake_fishery.json`, `mi_regulations.json`) so I can integrate them.
 
-That's it. Claude Code does the rest.
+Claude Code drives everything.
 
 ## Manual setup (if you don't want to use Claude Code)
 

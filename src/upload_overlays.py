@@ -149,17 +149,26 @@ def upload_file(local_path: Path, remote_path: str, content_type: str, skip_if_u
 
 
 def build_index() -> list[dict]:
-    """Walk every <slug>/bounds.json and assemble a single index with pre-baked URLs."""
+    """Walk every <slug>/bounds.json and assemble the top-level index.
+
+    Slim form: only fields the app actually uses for rendering and
+    tap-to-identify. `polygons_url` is omitted — the app reconstructs it
+    from `lake_slug` (saves ~145 bytes/entry × 82k entries = ~12 MB).
+    """
+    KEEP = (
+        "south", "west", "north", "east",
+        "lake_slug", "lake_name",
+        "max_depth_ft", "depth_source", "areasqkm",
+    )
     entries: list[dict] = []
     for slug_dir in sorted(p for p in OVERLAYS_DIR.iterdir() if p.is_dir()):
         slug = slug_dir.name
         bounds_path = slug_dir / "bounds.json"
-        png_path = slug_dir / "overlay.png"
-        if not (bounds_path.exists() and png_path.exists()):
+        polygons_path = slug_dir / "polygons.json"
+        if not (bounds_path.exists() and polygons_path.exists()):
             continue
-        meta = json.loads(bounds_path.read_text())
-        meta.pop("_status", None)
-        meta["image_url"] = public_download_url(f"depth_overlays/{slug}/overlay.png")
+        full = json.loads(bounds_path.read_text())
+        meta = {k: full[k] for k in KEEP if k in full}
         entries.append(meta)
     return entries
 
@@ -187,6 +196,7 @@ def main(argv: list[str]) -> int:
         for slug_dir in sorted(p for p in OVERLAYS_DIR.iterdir() if p.is_dir()):
             slug = slug_dir.name
             for fname, ctype in [
+                ("polygons.json", "application/json"),
                 ("overlay.png", "image/png"),
                 ("bounds.json", "application/json"),
             ]:
