@@ -1,0 +1,1468 @@
+{
+  "year": 2026,
+  "statewide": {
+    "Largemouth & Smallmouth Bass": {
+      "species": "Largemouth & Smallmouth Bass",
+      "season": "Open 3rd Sat.",
+      "notes": "p. 12"
+    },
+    "Muskellunge": {
+      "species": "Muskellunge",
+      "season": "Open 15",
+      "notes": "pp. 12-14"
+    },
+    "Channel Catfish, Flathead Catfish, Cisco, Lake Whitefish, Round Whitefish, Smelt, Sunfishes, White Bass, Yellow Perch & Other Species": {
+      "species": "Channel Catfish, Flathead Catfish, Cisco, Lake Whitefish, Round Whitefish, Smelt, Sunfishes, White Bass, Yellow Perch & Other Species",
+      "season": "Open",
+      "notes": "pp. 12-14"
+    },
+    "Largemouth Bass": {
+      "species": "Largemouth Bass",
+      "season": "3rd Sat. in June \u2013 Dec. 31: L. St. Clair, St. Clair R., Detroit R. (See NOTE 2) Sat. before Memorial Day \u2013 Dec. 31: All other waters including Gr. Lakes (except those listed in NOTE 2)",
+      "minimum_size_in": 14,
+      "daily_limit": 5,
+      "possession_limit": 5,
+      "notes": "See NOTE 2"
+    },
+    "Smallmouth Bass": {
+      "species": "Smallmouth Bass",
+      "season": "3rd Sat. in June \u2013 Dec. 31: L. St. Clair, St. Clair R., Detroit R. (See NOTE 2) Sat. before Memorial Day \u2013 Dec. 31: All other waters including Gr. Lakes (except those listed in NOTE 2)",
+      "minimum_size_in": 14,
+      "daily_limit": 5,
+      "possession_limit": 5,
+      "notes": "See NOTE 2"
+    },
+    "Walleye": {
+      "species": "Walleye",
+      "season": "null",
+      "minimum_size_in": 20,
+      "daily_limit": 5,
+      "possession_limit": 5,
+      "notes": "null"
+    },
+    "Northern Pike": {
+      "species": "Northern Pike",
+      "season": "null",
+      "minimum_size_in": 30,
+      "daily_limit": 5,
+      "possession_limit": 2,
+      "notes": "null"
+    },
+    "Flathead Catfish": {
+      "species": "Flathead Catfish",
+      "season": "Open All Year",
+      "minimum_size_in": 15,
+      "daily_limit": 5,
+      "possession_limit": 5
+    },
+    "Channel Catfish": {
+      "species": "Channel Catfish",
+      "season": "Open All Year",
+      "minimum_size_in": 12,
+      "daily_limit": "Catch-and-Immediate-Release",
+      "possession_limit": 10,
+      "notes": "No fishing is allowed during the closed season in the Brule R. upstream from U.S. Hwy 2 Bridge (T41N, R32W, S9) Iron Co., MI and the Montreal R. above Superior Falls flowage."
+    },
+    "Muskellunge (including Tiger Muskellunge)": {
+      "species": "Muskellunge (including Tiger Muskellunge)",
+      "season": "1st Sat. in June \u2013 Dec. 31",
+      "minimum_size_in": 42,
+      "daily_limit": "Catch-and-Immediate-Release",
+      "possession_limit": 1,
+      "notes": "No fishing is allowed during the closed season in the Brule R. upstream from U.S. Hwy 2 Bridge (T41N, R32W, S9) Iron Co., MI and the Montreal R. above Superior Falls flowage."
+    },
+    "Yellow Perch": {
+      "species": "Yellow Perch",
+      "season": "Open All Year",
+      "daily_limit": 25,
+      "possession_limit": 25,
+      "notes": "See NOTE 5"
+    },
+    "Sunfishes": {
+      "species": "Sunfishes",
+      "season": "Open All Year",
+      "daily_limit": 25,
+      "possession_limit": 25,
+      "notes": "See NOTE 6"
+    },
+    "White Bass": {
+      "species": "White Bass",
+      "season": "Open All Year",
+      "daily_limit": 10,
+      "possession_limit": 10,
+      "notes": "See NOTE 7"
+    },
+    "Cisco, Lake Whitefish, Round Whitefish": {
+      "species": "Cisco, Lake Whitefish, Round Whitefish",
+      "season": "Open All Year",
+      "daily_limit": "Catch-and-Immediate-Release",
+      "possession_limit": 5,
+      "notes": "No fishing is allowed during the closed season in the Brule R. upstream from U.S. Hwy 2 Bridge (T41N, R32W, S9) Iron Co., MI and the Montreal R. above Superior Falls flowage."
+    },
+    "Lake Sturgeon": {
+      "species": "Lake Sturgeon",
+      "season": "Menominee R. from Grand Rapids Dam upstream to Sturgeon Falls Dam",
+      "minimum_size_in": 60,
+      "daily_limit": "Catch-and-Immediate-Release",
+      "notes": "No fishing is allowed during the closed season in the Brule R. upstream from U.S. Hwy 2 Bridge (T41N, R32W, S9) Iron Co., MI and the Montreal R. above Superior Falls flowage."
+    },
+    "Smelt": {
+      "species": "Smelt",
+      "season": "Open All Year",
+      "possession_limit": 2,
+      "notes": "See p. 23, General Netting Regulations table"
+    },
+    "Burbot": {
+      "species": "Burbot",
+      "season": "Open All Year",
+      "daily_limit": 5,
+      "possession_limit": 5
+    },
+    "All others": {
+      "species": "All others",
+      "season": "Open All Year",
+      "notes": "No fishing is allowed during the closed season in the Brule R. upstream from U.S. Hwy 2 Bridge (T41N, R32W, S9) Iron Co., MI and the Montreal R. above Superior Falls flowage.",
+      "daily_limit": "Catch-and-Immediate-Release"
+    },
+    "Bowfin": {
+      "species": "Bowfin",
+      "season": "Open All Year",
+      "notes": "Bowfin, Bullheads, Burbot, Carp, Catfish, Cisco, Drum, Gizzard Shad, Goldfish, Grass Carp, Longnose Gar, Smelt, Suckers, Whitefish"
+    },
+    "Lake Trout": {
+      "species": "Lake Trout",
+      "season": "Open All Year",
+      "notes": "5 fish, with no more than 3 trout 15\" or greater.",
+      "minimum_size_in": 15,
+      "daily_limit": 5,
+      "possession_limit": 3
+    },
+    "Brook Trout": {
+      "species": "Brook Trout",
+      "season": "Last Sat. in April \u2013 Oct. 31",
+      "minimum_size_in": 10,
+      "daily_limit": 5,
+      "possession_limit": 3,
+      "notes": "5 fish, with no more than 3 trout 15\" or greater."
+    },
+    "Lake Trout and Splake": {
+      "species": "Lake Trout and Splake",
+      "season": "Open All Year",
+      "minimum_size_in": 15,
+      "daily_limit": 3,
+      "possession_limit": 3,
+      "notes": "The daily possession limit shall not include more than 1 Lake Trout 34\" or greater."
+    },
+    "Frogs, toads, salamanders": {
+      "species": "Frogs, toads, salamanders",
+      "season": "Last Sat. in May \u2013 Nov. 15",
+      "daily_limit": 10,
+      "possession_limit": 10,
+      "notes": "none"
+    },
+    "Snapping turtles": {
+      "species": "Snapping turtles",
+      "season": "July 15 \u2013 Sept. 15",
+      "minimum_size_in": 13,
+      "daily_limit": 1,
+      "possession_limit": 2,
+      "notes": "13\" minimum carapace length"
+    },
+    "Softshell turtles": {
+      "species": "Softshell turtles",
+      "season": "July 15 \u2013 Sept. 15",
+      "daily_limit": 1,
+      "possession_limit": 2,
+      "notes": "none"
+    },
+    "All other turtles (painted, musk, map, red-eared slider); snakes and lizards": {
+      "species": "All other turtles (painted, musk, map, red-eared slider); snakes and lizards",
+      "season": "Open All Year",
+      "minimum_size_in": 3,
+      "daily_limit": 6,
+      "possession_limit": "no more than 1 turtle of any one turtle species",
+      "notes": "none"
+    },
+    "Bowfin, Carp, Goldfish, Gizzard Shad, Longnose Gar, Smelt, Suckers": {
+      "species": "Bowfin, Carp, Goldfish, Gizzard Shad, Longnose Gar, Smelt, Suckers",
+      "season": "Mar 20 \u2013 May 31",
+      "notes": "Dip nets may not exceed 9' x 9' square and permit is required if equipment is to be left overnight."
+    },
+    "Minnows": {
+      "species": "Minnows",
+      "season": "Open all year",
+      "notes": "Seine, Hand Net, Dip Net"
+    },
+    "Alewife, Minnows, Smelt, Gizzard Shad": {
+      "species": "Alewife, Minnows, Smelt, Gizzard Shad",
+      "season": "Open all year",
+      "notes": "Cast Net"
+    },
+    "Trout, Salmon": {
+      "species": "Trout, Salmon",
+      "season": "Last Sat. in April \u2013 Sep. 30",
+      "minimum_size_in": 8,
+      "daily_limit": 5,
+      "possession_limit": 5,
+      "notes": "No fishing is allowed during the closed season in the Brule R. upstream from U.S. Hwy 2 Bridge (T41N, R32W, S9) Iron Co., MI and the Montreal R. above Superior Falls flowage."
+    },
+    "Smallmouth & Largemouth Bass": {
+      "species": "Smallmouth & Largemouth Bass",
+      "season": "3rd Sat. in June \u2013 Dec. 31",
+      "minimum_size_in": 14,
+      "daily_limit": 5,
+      "possession_limit": 5,
+      "notes": "No fishing is allowed during the closed season in the Brule R. upstream from U.S. Hwy 2 Bridge (T41N, R32W, S9) Iron Co., MI and the Montreal R. above Superior Falls flowage."
+    },
+    "Walleye, Sauger": {
+      "species": "Walleye, Sauger",
+      "season": "1st Sat. in May \u2013 March 1",
+      "minimum_size_in": 15,
+      "daily_limit": 5,
+      "possession_limit": 5,
+      "notes": "No fishing is allowed during the closed season in the Brule R. upstream from U.S. Hwy 2 Bridge (T41N, R32W, S9) Iron Co., MI and the Montreal R. above Superior Falls flowage."
+    },
+    "Bluegill, Crappie, Sunfish, Yellow Perch": {
+      "species": "Bluegill, Crappie, Sunfish, Yellow Perch",
+      "season": "Open All Year",
+      "daily_limit": 25,
+      "notes": "No fishing is allowed during the closed season in the Brule R. upstream from U.S. Hwy 2 Bridge (T41N, R32W, S9) Iron Co., MI and the Montreal R. above Superior Falls flowage."
+    },
+    "All other species": {
+      "species": "All other species",
+      "season": "null",
+      "possession_limit": 10,
+      "notes": "null"
+    },
+    "Brown Trout": {
+      "species": "Brown Trout",
+      "season": "Open All Year",
+      "minimum_size_in": 10,
+      "daily_limit": 5,
+      "possession_limit": 3,
+      "notes": "5 fish, with no more than 3 trout 15\" or greater."
+    },
+    "Rainbow Trout": {
+      "species": "Rainbow Trout",
+      "season": "Year-round",
+      "minimum_size_in": 15,
+      "daily_limit": 3,
+      "possession_limit": 5,
+      "notes": "No more than one Rainbow Trout 20 inches or greater."
+    },
+    "Splake": {
+      "species": "Splake",
+      "season": "Open All Year",
+      "minimum_size_in": 10,
+      "daily_limit": 5,
+      "possession_limit": 3,
+      "notes": "5 fish, with no more than 3 trout 15\" or greater."
+    },
+    "Coho": {
+      "species": "Coho",
+      "season": "Open All Year",
+      "minimum_size_in": 10,
+      "daily_limit": 5,
+      "possession_limit": 3,
+      "notes": "5 fish, with no more than 3 trout 15\" or greater."
+    },
+    "Chinook": {
+      "species": "Chinook",
+      "season": "Open All Year",
+      "minimum_size_in": 10,
+      "daily_limit": 5,
+      "possession_limit": 3,
+      "notes": "5 fish, with no more than 3 trout 15\" or greater."
+    },
+    "Pink Salmon": {
+      "species": "Pink Salmon",
+      "season": "Open All Year",
+      "minimum_size_in": 10,
+      "daily_limit": 5,
+      "possession_limit": 3,
+      "notes": "5 fish, with no more than 3 trout 15\" or greater."
+    },
+    "Atlantic Salmon": {
+      "species": "Atlantic Salmon",
+      "season": "Open All Year",
+      "minimum_size_in": 15,
+      "daily_limit": 5,
+      "possession_limit": 3,
+      "notes": "5 fish, with no more than 3 trout 15\" or greater."
+    }
+  },
+  "exceptions": [
+    {
+      "water_body": "Stannard Rock and Big Reef",
+      "species": "Lake Trout and Splake",
+      "rule": "New possession limits"
+    },
+    {
+      "water_body": "Two lakes",
+      "species": "Walleye",
+      "rule": "Protected Slot Limit (PSL) Lakes"
+    },
+    {
+      "water_body": "Additional Great Lakes waters",
+      "species": "Burbot",
+      "rule": "New Burbot Possession Limit"
+    },
+    {
+      "water_body": "Menominee River Lake",
+      "species": "Sturgeon",
+      "rule": "New CIR season"
+    },
+    {
+      "water_body": "Lake St. Clair & St. Clair & Detroit rivers",
+      "species": null,
+      "rule": "Possession season on Lake St. Clair & St. Clair & Detroit rivers"
+    },
+    {
+      "water_body": "Lake St. Clair & St. Clair & Detroit rivers",
+      "species": null,
+      "rule": "Possession season on Lake St. Clair & St. Clair & Detroit rivers"
+    },
+    {
+      "water_body": "Lake St. Clair & St. Clair & Detroit rivers",
+      "species": null,
+      "rule": "Possession season on Lake St. Clair & St. Clair & Detroit rivers"
+    },
+    {
+      "water_body": "Betsie R.",
+      "county": "Benzie and Manistee Co.",
+      "species": "all waters",
+      "rule": "terminal fishing gear is restricted to single-pointed hooks or jigs, measuring 1/2-inch or less from point to shank or treble hooks 3/8-inch or less from point to shank ONLY when attached to a body bait, plug, spinner or spoon."
+    },
+    {
+      "water_body": "Bear Cr.",
+      "county": "Manistee Co.",
+      "species": "all waters",
+      "rule": "terminal fishing gear is restricted to single-pointed hooks or jigs, measuring 1/2-inch or less from point to shank or treble hooks 3/8-inch or less from point to shank ONLY when attached to a body bait, plug, spinner or spoon."
+    },
+    {
+      "water_body": "Manistee R.",
+      "county": "Manistee Co.",
+      "species": "from Tippy Dam downstream to Railroad Bridge below M-55",
+      "rule": "terminal fishing gear is restricted to single-pointed hooks or jigs, measuring 1/2-inch or less from point to shank or treble hooks 3/8-inch or less from point to shank ONLY when attached to a body bait, plug, spinner or spoon."
+    },
+    {
+      "water_body": "Big Sable R.",
+      "county": "Mason Co.",
+      "species": "from mouth upstream to Hamlin Lake Dam",
+      "rule": "terminal fishing gear is restricted to single-pointed hooks or jigs, measuring 1/2-inch or less from point to shank or treble hooks 3/8-inch or less from point to shank ONLY when attached to a body bait, plug, spinner or spoon."
+    },
+    {
+      "water_body": "Pere Marquette R.",
+      "county": "Lake, Mason, Newaygo and Oceana Cos.",
+      "species": "all waters",
+      "rule": "terminal fishing gear is restricted to single-pointed hooks or jigs, measuring 1/2-inch or less from point to shank or treble hooks 3/8-inch or less from point to shank ONLY when attached to a body bait, plug, spinner or spoon."
+    },
+    {
+      "water_body": "Little Manistee R.",
+      "county": "Lake, Manistee and Mason Cos.",
+      "species": "all waters",
+      "rule": "terminal fishing gear is restricted to single-pointed hooks or jigs, measuring 1/2-inch or less from point to shank or treble hooks 3/8-inch or less from point to shank ONLY when attached to a body bait, plug, spinner or spoon."
+    },
+    {
+      "water_body": "White R.",
+      "county": "Lake, Manistee and Mason Cos.",
+      "species": "from mouth upstream to Hesperia Dam",
+      "rule": "terminal fishing gear is restricted to single-pointed hooks or jigs, measuring 1/2-inch or less from point to shank or treble hooks 3/8-inch or less from point to shank ONLY when attached to a body bait, plug, spinner or spoon."
+    },
+    {
+      "water_body": "N. Br. White R.",
+      "county": "Muskegon and Oceana Cos.",
+      "species": "upstream to Croton Dam",
+      "rule": "terminal fishing gear is restricted to single-pointed hooks or jigs, measuring 1/2-inch or less from point to shank or treble hooks 3/8-inch or less from point to shank ONLY when attached to a body bait, plug, spinner or spoon."
+    },
+    {
+      "water_body": "Muskegon R.",
+      "county": "Muskegon and Newaygo Cos.",
+      "species": "upstream to Croton Dam",
+      "rule": "terminal fishing gear is restricted to single-pointed hooks or jigs, measuring 1/2-inch or less from point to shank or treble hooks 3/8-inch or less from point to shank ONLY when attached to a body bait, plug, spinner or spoon."
+    },
+    {
+      "water_body": "N. Br. Pentwater R.",
+      "county": "Mason and Oceana Cos.",
+      "species": "upstream to Hart Dam",
+      "rule": "terminal fishing gear is restricted to single-pointed hooks or jigs, measuring 1/2-inch or less from point to shank or treble hooks 3/8-inch or less from point to shank ONLY when attached to a body bait, plug, spinner or spoon."
+    },
+    {
+      "water_body": "S. Br. Pentwater R.",
+      "county": "Mason and Oceana Cos.",
+      "species": "upstream to Hart Dam",
+      "rule": "terminal fishing gear is restricted to single-pointed hooks or jigs, measuring 1/2-inch or less from point to shank or treble hooks 3/8-inch or less from point to shank ONLY when attached to a body bait, plug, spinner or spoon."
+    },
+    {
+      "water_body": "St. Clair R.",
+      "county": "Wayne Co.",
+      "species": "null",
+      "rule": "The Detroit R. begins at the imaginary east/west line extending due south of the Windmill Point Light, Wayne Co., and ends at the imaginary east/west line drawn through the most southerly point of Celeron Isl."
+    },
+    {
+      "water_body": "Stannard Rock",
+      "county": "null",
+      "species": "null",
+      "rule": "Defined as the area east of a line of longitude at -87.28 degrees, south of a line of latitude at 47.27 degrees, west of a line of longitude at -87.11 degrees, and north of a line of latitude at 47.13 degrees."
+    },
+    {
+      "water_body": "Big Reef",
+      "county": "null",
+      "species": "null",
+      "rule": "Defined as the area east of a line of longitude at -86.55 degrees, and south of a line of latitude at 46.93 degrees, and west of a line of longitude at -86.37 degrees, and north of a line of latitude at 46.7 degrees."
+    },
+    {
+      "water_body": "Great Lakes and Great Lakes Connecting Waters",
+      "county": "null",
+      "species": "null",
+      "rule": "This gear may not be used on rivers or streams."
+    },
+    {
+      "water_body": "Michigan-Wisconsin Boundary Waters",
+      "county": "null",
+      "species": "null",
+      "rule": "See exceptions on the Michigan Wisconsin Boundary Waters (see pp. 24\u201325)."
+    },
+    {
+      "water_body": "Leelanau Co.: Hatlem's Cr.",
+      "county": "Leelanau Co.",
+      "species": "null",
+      "rule": "Gear restrictions are as follows: seines must not be over 12 feet by 4 feet; hand nets not over 8 square feet and without sides or walls; and minnow traps not over 24\" long and need to have a funnel opening no larger than 1 1/2\"."
+    },
+    {
+      "water_body": "Michigan-Wisconsin Boundary Waters",
+      "county": null,
+      "species": null,
+      "rule": "It is unlawful to possess fishing gear or fish for suckers on designated trout waters during the closed fishing season."
+    },
+    {
+      "water_body": "Sylvan Wilderness Area",
+      "county": null,
+      "species": null,
+      "rule": "See p. 26 for exceptions to General Regulations by County."
+    },
+    {
+      "water_body": "Inland Trout & Salmon Regulations",
+      "county": null,
+      "species": null,
+      "rule": "See pp. 42\u201365 for exceptions."
+    },
+    {
+      "water_body": "L. Huron",
+      "county": "MH-4",
+      "species": "Walleye",
+      "rule": "Includes Saginaw Bay and lower Saginaw River, from the mouth of the river upstream to the West Center Street Bridge."
+    },
+    {
+      "water_body": "L. Erie",
+      "county": "null",
+      "species": "Walleye",
+      "rule": "Includes Detroit River, L. St. Clair, and St. Clair River."
+    },
+    {
+      "water_body": "L. Michigan",
+      "county": "Little Bay de Noc",
+      "species": "Walleye",
+      "rule": "Includes Little Bay de Noc."
+    },
+    {
+      "water_body": "L. Michigan",
+      "county": "Green Bay",
+      "species": "Walleye",
+      "rule": "Includes Green Bay."
+    },
+    {
+      "water_body": "Ontonagon River",
+      "county": "Ontonagon",
+      "species": "Walleye",
+      "rule": "Includes Ontonagon River."
+    },
+    {
+      "water_body": "Portage and Torch L. systems",
+      "county": "Houghton",
+      "species": "Walleye",
+      "rule": "Includes Walleye with a size greater than 23 inches."
+    },
+    {
+      "water_body": "Walleye Protected Slot Limit Waters",
+      "county": "Marquette",
+      "species": "Walleye",
+      "rule": "Includes Walleye with a size between 18 inches and 23 inches."
+    },
+    {
+      "water_body": "Lake Michigan",
+      "county": "MI/IN border northward to the 45th Parallel",
+      "species": null,
+      "rule": "waters north of the MI/IN border northward to the 45th Parallel excluding all waters of Grand Traverse Bay."
+    },
+    {
+      "water_body": "Lake Michigan",
+      "county": "MI/WI border northward to the southern edge of the Ford R. mouth",
+      "species": null,
+      "rule": "waters from the MI/WI border northward to the southern edge of the Ford R. mouth extending out 2 miles from shore."
+    },
+    {
+      "water_body": "Lake Michigan",
+      "county": "Point Detour (Southern tip of the Garden Peninsula) eastward to the west edge of the mouth of the Brevort R.",
+      "species": null,
+      "rule": "waters from Point Detour (Southern tip of the Garden Peninsula) eastward to the west edge of the mouth of the Brevort R., extending out 5 miles from shore."
+    },
+    {
+      "water_body": "Lake Huron",
+      "county": "waters south of the southernmost pier of the Thunder Bay R.",
+      "species": null,
+      "rule": "waters south of the southernmost pier of the Thunder Bay R., extending south to the mouth of the St. Clair R. (Fort Gratiot Light)"
+    },
+    {
+      "water_body": "Lake Erie",
+      "county": "waters north of the MI/OH border northward to the line extending due east and west of the most southerly point of Celeron Island in the Detroit River",
+      "species": null,
+      "rule": "waters north of the MI/OH border northward to the line extending due east and west of the most southerly point of Celeron Island in the Detroit River"
+    },
+    {
+      "water_body": "Lake Superior",
+      "county": "waters from the MI/WI border eastward to the St. Marys R. (Birch ront thereof, that northerly point of Round Island, the th to Point Aux le exwesternly point of Round Island Pins light to the m of the shore of Roost Point Range host",
+      "species": null,
+      "rule": "waters from the MI/WI border eastward to the St. Marys R. (Birch ront thereof, that northerly point of Round Island, the th to Point Aux le exwesternly point of Round Island Pins light to the m of the shore of Roost Point Range host"
+    },
+    {
+      "water_body": "St. Marys R.",
+      "species": "Pink Salmon",
+      "rule": "5 additional Pink Salmon allowed from last Sat. in April \u2013 Sept. 30."
+    },
+    {
+      "water_body": "Lake Michigan",
+      "county": "All",
+      "species": "Lake Trout",
+      "rule": "All refuges are closed to taking, keeping, and sportfishing for lake trout."
+    },
+    {
+      "water_body": "Lake Michigan",
+      "county": "All",
+      "species": "Lake Trout",
+      "rule": "Reduced Possession Limit Zones"
+    },
+    {
+      "water_body": "All Great Lakes, L. St. Clair, St. Clair R., Detroit R., and St. Marys R.",
+      "county": null,
+      "species": null,
+      "rule": "Nets and seines may not be fished within 100' of any dam."
+    },
+    {
+      "water_body": "All Lower Peninsula and Upper Peninsula streams, except Designated Trout Streams",
+      "county": null,
+      "species": null,
+      "rule": "Dip nets may not exceed 12' x 4' and may only be used for minnows except under a scientific collector's permit issued by the DNR."
+    },
+    {
+      "water_body": "All waters, except Designated Trout Lakes & Streams and those waters closed to minnow harvest",
+      "county": null,
+      "species": null,
+      "rule": "There is a two-gallon daily possession limit on Smelt."
+    },
+    {
+      "water_body": "All waters",
+      "county": null,
+      "species": null,
+      "rule": "Seines may not exceed 12' x 4' and may only be used for minnows except under a scientific collector's permit issued by the DNR."
+    },
+    {
+      "water_body": "Cowboy Lake",
+      "county": "Dickinson Co.",
+      "species": null,
+      "rule": "NOT part of the MI-WI Boundary Waters."
+    },
+    {
+      "water_body": "Menominee R. from Grand Rapids Dam upstream to Sturgeon Falls Dam",
+      "species": "Lake Sturgeon",
+      "rule": "Catch-and-Immediate-Release"
+    },
+    {
+      "water_body": "Banks, East Bear, West Bear, Clark, Corey, Cub, Deer Island, Dorothy, Elsie, Fisher, Florence, Germain, Glimmerglass, Golden Silence, Hay, Helen, High, Honey, Jay, Johnson Springs, Katherine, Kerr, Lilius, Lois, Loon, Louise, Marsh, Moss, Mountain, Snap Jack, Trapper and Whitefish",
+      "county": "null",
+      "species": "null",
+      "rule": "Special regulations apply to these lakes in Gogebic Co."
+    },
+    {
+      "water_body": "Brundage Cr. and trib., Kinney Cr. and Stanley Cr.",
+      "county": "null",
+      "species": "null",
+      "rule": "Baitfish shall not be used or possessed on the following waters: Brundage Cr. and trib., Kinney Cr. and Stanley Cr., from its confluence with the Platte R. (T26N, R13W, S7), to their headwaters, including Brundage Spring Pond."
+    },
+    {
+      "water_body": "Pendills L. (T47N, R4W, S25, 26) including tributary Pendills Cr. downstream to its confluence with L. Superior (T47N, R4W, S28). Sullivan Cr. from its headwaters (T46N, R4W, S32) downstream to its confluence with the N. Br. of the Pine R. (T45N, R4W, S23). Viddian Cr. from its headwaters (T47N, R4W, S32) downstream to its confluence with Pendills Cr. (T47N, R4W, S28).",
+      "county": "null",
+      "species": "null",
+      "rule": "Baitfish shall not be used or possessed on the following waters: Pendills L. (T47N, R4W, S25, 26) including tributary Pendills Cr. downstream to its confluence with L. Superior (T47N, R4W, S28). Sullivan Cr. from its headwaters (T46N, R4W, S32) downstream to its confluence with the N. Br. of the Pine R. (T45N, R4W, S23). Viddian Cr. from its headwaters (T47N, R4W, S32) downstream to its confluence with Pendills Cr. (T47N, R4W, S28)."
+    },
+    {
+      "water_body": "Cherry Cr. from the location of the Cherry Creek Sun Rd. (T47N, R24W, S18) to the headwaters at County Rd 480 (T47N, R25W, S22).",
+      "county": "Marquette",
+      "species": "null",
+      "rule": "Baitfish shall not be used or possessed on the following waters: Cherry Cr. from the location of the Cherry Creek Sun Rd. (T47N, R24W, S18) to the headwaters at County Rd 480 (T47N, R25W, S22)."
+    },
+    {
+      "water_body": "Slagle Cr. from M-37 upstream.",
+      "county": "Wexford",
+      "species": "null",
+      "rule": "Baitfish shall not be used or possessed on the following waters: Slagle Cr. from M-37 upstream."
+    },
+    {
+      "water_body": "Baptist L.",
+      "county": "Newaygo",
+      "species": "Walleye, Channel Catfish, Flathead Catfish or Bullheads",
+      "rule": "no possession"
+    },
+    {
+      "water_body": "Brush and Sand Lks.",
+      "county": "Newaygo",
+      "species": "Channel Catfish, Flathead Catfish or Bullheads",
+      "rule": "no possession"
+    },
+    {
+      "water_body": "Crystal L.",
+      "county": "Newaygo",
+      "species": "Walleye",
+      "rule": "no possession"
+    },
+    {
+      "water_body": "Pere Marquette R. and Muskegon R. (upstream to Croton Dam)",
+      "county": "Newaygo",
+      "species": "Walleye",
+      "rule": "special artificial lure regulations apply (p. 8)"
+    },
+    {
+      "water_body": "Upper Bushman L.",
+      "county": "Oakland",
+      "species": "all species",
+      "rule": "catch-and-immediate-release only"
+    },
+    {
+      "water_body": "Pere Marquette R., White R. (from mouth upstream to Hesperia Dam) and all waters of the N. Br. White R.",
+      "county": "Oceana",
+      "species": "all species",
+      "rule": "special artificial lure regulations apply (p. 8)"
+    },
+    {
+      "water_body": "L. Gogebic",
+      "county": "Ontonagon",
+      "species": "Yellow Perch",
+      "rule": "daily possession limit for Yellow Perch is 25 with no more than 5 Yellow Perch 12\" or greater"
+    },
+    {
+      "water_body": "W. Br. Ontonagon R.",
+      "county": "Ontonagon",
+      "species": "all species",
+      "rule": "fishing restricted to artificial lures only"
+    },
+    {
+      "water_body": "L. of the Clouds (Carp L.)",
+      "county": "Ontonagon",
+      "species": "all species",
+      "rule": "fishing restricted to artificial lures only"
+    },
+    {
+      "water_body": "Grand L. Pike Marsh",
+      "county": "Presque Isle",
+      "species": "all species",
+      "rule": "closed to fishing whenever marsh is operating"
+    },
+    {
+      "water_body": "Rainy R.",
+      "county": "Presque Isle",
+      "species": "all species",
+      "rule": "closed to fishing April 1 \u2013 May 14"
+    },
+    {
+      "water_body": "Shuberts Cr. (Monaghan Cr.)",
+      "county": "Presque Isle",
+      "species": "all species",
+      "rule": "closed to fishing April 1 \u2013 May 14"
+    },
+    {
+      "water_body": "Swan R.",
+      "county": "Presque Isle",
+      "species": "all species",
+      "rule": "from 300' above weir to mouth closed to fishing whenever weir is in place"
+    },
+    {
+      "water_body": "Denton Cr. from the Lake James Dam downstream to Houghton L.",
+      "county": "Roscommon",
+      "species": "all species",
+      "rule": "closed to fishing March 23 \u2013 April 23"
+    },
+    {
+      "water_body": "Cut R. from confluence with Backus Cr. upstream to outlet at Marl L.",
+      "county": "Roscommon",
+      "species": "all species",
+      "rule": "closed to fishing March 23 \u2013 April 23"
+    },
+    {
+      "water_body": "Pleasant (Big Pleasant) and Corey Lks.",
+      "county": "St. Joseph",
+      "species": "Bass",
+      "rule": "minimum size limit for bass is 10\""
+    },
+    {
+      "water_body": "Bad R., Cass R., Flint R., Saginaw R. from upstream of the West Center St. (Douglas G. Schenk) Bridge, Shiawassee and Tittabawassee Rivers and all their trib.",
+      "county": "Saginaw",
+      "species": "all species",
+      "rule": "from March 16 \u2013 Fri. before the last Sat. in April: Anglers are limited to using unweighted single-pointed hooks, natural bait, and sinkers or weights or artificial lures with unweighted single-pointed hooks"
+    },
+    {
+      "water_body": "Thompson Cr.",
+      "county": "Schoolcraft",
+      "species": "all species",
+      "rule": "closed to use of hand nets"
+    },
+    {
+      "water_body": "Seney National Wildlife Refuge waters",
+      "county": "Schoolcraft",
+      "species": "all species",
+      "rule": "limited fishing, contact Refuge office (906-586-9851) or visit www.fws.gov/refuge/Seney"
+    },
+    {
+      "water_body": "Big Island Lakes Complex (Big Island, Bluegill, Byers, Center, Coattail, Cucumber, Farm (Blush), Jarr, Klondike, McInnes, Mid, Neville, Onega, Pear, Townline, Upper and Vance Lks.)",
+      "county": "Schoolcraft",
+      "species": "all species",
+      "rule": "no wheeled or motorized vehicles (including electric or outboard motors) are allowed; artificial lures only; no spearing, no netting, and use of live bait prohibited; Muskelunge (including Tiger Muskelunge) fishing season is May 15 \u2013 Nov. 30, possession season is 1st Sat. in June \u2013 Nov. 30, minimum size limit 42\", possession limit is 1 fish per angler per season, anglers must register all harvested Muskelunge (p. 9); Northern Pike open season May 15 \u2013 Nov. 30, minimum size limit 24\", and possession limit is 2 Northern Pike; bass fishing is open from Sat. before Memorial Day \u2013 Nov. 30, minimum size limit 18\", and possession limit is 1; perch, Bluegill and Pumpkinseed open season is from last Sat. in April \u2013 Nov. 30, possession limit is 5 fish in combination; all other fish no open season. Unlawful to launch or retrieve motorized vessel from the port of Grand Haven from the westermost pier head extending into L. Michigan to the US-31 bridge (North bound Beacon Blvd.)"
+    },
+    {
+      "water_body": "Otsego L.",
+      "county": "Otsego",
+      "species": "all species",
+      "rule": "closed to fishing March 16 \u2013 June 15"
+    },
+    {
+      "water_body": "Otsego L. Pike Marsh",
+      "county": "Otsego",
+      "species": "all species",
+      "rule": "see Lake Sturgeon regulations (p. 15)"
+    },
+    {
+      "water_body": "Clinton Cr.",
+      "county": "Presque Isle",
+      "species": "all species",
+      "rule": "closed to fishing April 1 \u2013 May 14"
+    },
+    {
+      "water_body": "L. Pike Marsh",
+      "county": "Presque Isle",
+      "species": "all species",
+      "rule": "it is unlawful for any person other than state employee to use or o vehicle on the access road leading from J. 5 to the Grand L. Pike Marsh during March \u2013 May, closed to fishing whenever marsh is operating"
+    },
+    {
+      "water_body": "Rainy R.",
+      "county": "Presque Isle",
+      "species": "all species",
+      "rule": "closed to fishing April 1 \u2013 May 14"
+    },
+    {
+      "water_body": "Shuberts Cr. (Monaghan Cr.)",
+      "county": "Presque Isle",
+      "species": "all species",
+      "rule": "closed to fishing April 1 \u2013 May 14"
+    },
+    {
+      "water_body": "Swan R.",
+      "county": "Presque Isle",
+      "species": "all species",
+      "rule": "from 300' above weir to mouth closed to fishing whenever weir is in place"
+    },
+    {
+      "water_body": "Huron R. from Mast Rd. Bridge in Dexter (T1S, R5E, S32) downstream to Delhi Rd. Bridge (T2S, R5E, S2)",
+      "county": "Washtenaw",
+      "species": "Bass",
+      "rule": "catch-and-immediate-release only on bass"
+    },
+    {
+      "water_body": "Horseshoe L.",
+      "county": "Washtenaw",
+      "species": "Bass",
+      "rule": "possession limit is 1, minimum size is 14\"; Northern Pike possession limit is 1, sunfish (NOTE 6, p. 14) possession limit is 10."
+    },
+    {
+      "water_body": "Great Lakes and connecting waterways",
+      "county": null,
+      "species": null,
+      "rule": "All vessels less than 16 feet to carry one wearable U.S. Coast Guard approved life jacket for each person on board."
+    },
+    {
+      "water_body": "Inland waters not connected to the Great Lakes",
+      "county": null,
+      "species": null,
+      "rule": "Each person on board must have either a wearable or throwaway PFD."
+    },
+    {
+      "water_body": "Craft 16 feet or longer",
+      "county": null,
+      "species": null,
+      "rule": "You must have at least one U.S. Coast Guard approved wearable PFD for each person on board: Offshore Life Jacket (Type I), Near-shore Bouyant Vest (Type II), Flotation Aid (Type III). PLUS you must have one throwaway PFD (Type IV) on board."
+    },
+    {
+      "water_body": "Au Sable River",
+      "county": "Crawford Co.",
+      "species": "Brook Trout, Brown Trout, Rainbow Trout",
+      "rule": "Fishing Season: open all year; Possession Season: closed all year; except for children under 12 the possession season is open all year; Tackle: artificial flies only; Daily Possession Limit: 2 trout with no more than 1 trout 18\" or greater; Minimum Size Limits: Brook Trout and Rainbow Trout \u2014 10\"; Brown Trout \u2014 18\". Mileage: 20.7 miles"
+    },
+    {
+      "water_body": "Mainstream (Crawford Co.) from South Wakeley Bridge Rd. (Wakeley Bridge) to McMasters Bridge Rd. (McMasters Bridge)",
+      "county": "Crawford Co.",
+      "species": "Brook Trout, Brown Trout, Rainbow Trout",
+      "rule": "Fishing Season: open all year; Possession Season: last Sat. in April - Sep. 30 for Brook Trout and Brown Trout; open all year for Rainbow Trout; Tackle: artificial lures only; Daily Possession Limit: 2 trout with no more than 1 trout 18\" or greater; Minimum Size Limits: Brook Trout and Rainbow Trout \u2014 10\"; Brown Trout \u2014 18\". Mileage: 8.0 miles"
+    },
+    {
+      "water_body": "Mainstream (Oscoda Co.) from Mainline (T26N, R3E, S7; 44\u00b0 39' 40.550\" N/ 84\u00b0 24.280\" W) to Evans Rd. (McKinley Bridge)",
+      "county": "Oscoda Co.",
+      "species": "Brook Trout, Brown Trout, Rainbow Trout",
+      "rule": "Fishing Season: open all year; Possession Season: last Sat. in April - Sep. 30 for Brook Trout and Brown Trout; open all year for Rainbow Trout; Tackle: artificial lures only; Daily Possession Limit: 2 trout with no more than 1 trout 18\" or greater; Minimum Size Limits: Brook Trout \u2014 7\"; Brown Trout \u2014 18\"; Rainbow Trout \u2014 10\". Mileage: 15.0 miles"
+    },
+    {
+      "water_body": "North Branch (Crawford Co.) from Sheep Ranch (T28N, R2W, S12; 44\u00b0 49' 40.470\" N/ 84\u00b0 29' 25.933\" W) to confluence with Mainstream",
+      "county": "Crawford Co.",
+      "species": "Brook Trout, Rainbow Trout",
+      "rule": "Fishing Season: open all year; Possession Season: last Sat. in April - Sep. 30 for Brook Trout and Brown Trout; open all year for Rainbow Trout; Tackle: artificial flies only; Daily Possession Limit: 2 trout with no more than 1 trout 18\" or greater; Minimum Size Limits: Brook Trout and Rainbow Trout \u2014 10\"; Brown Trout \u2014 18\". Mileage: 20.7 miles"
+    },
+    {
+      "water_body": "South Branch (Crawford Co.) from Chase Bridge Rd. (Chase Bridge) to Lower High Banks (T25N, R2W, S13; 44\u00b0 33' 49.735\" N/ 84\u00b0 29' 59.107\" W)",
+      "county": "Crawford Co.",
+      "species": "Brook Trout, Rainbow Trout",
+      "rule": "Fishing Season: open all year; Possession Season: closed all year; except for children under 12 the possession season is open all year; Tackle: artificial flies only; Daily Possession Limit: zero trout; except children under 12 may keep 1 trout; Size Limits: for children under 12 there is an 8-inch minimum size limit and a 12-inch maximum size limit for trout. Mileage: 4.3 miles"
+    },
+    {
+      "water_body": "Mainstream (Crawford Co.) from Mainline (T26N, R3E, S7; 44\u00b0 39' 40.550\" N/ 84\u00b0 24.280\" W) to Evans Rd. (McKinley Bridge)",
+      "county": "Crawford Co.",
+      "species": "Brook Trout, Brown Trout, Rainbow Trout",
+      "rule": "Fishing Season: open all year; Possession Season: last Sat. in April - Sep. 30 for Brook Trout and Brown Trout; open all year for Rainbow Trout; Tackle: artificial lures only; Daily Possession Limit: 2 trout with no more than 1 trout 18\" or greater; Minimum Size Limits: Brook Trout and Rainbow Trout \u2014 10\"; Brown Trout \u2014 18\". Mileage: 15.0 miles"
+    },
+    {
+      "water_body": "Mainstream (Oscoda Co.) from Mainline (T26N, R3E, S7; 44\u00b0 39' 40.550\" N/ 84\u00b0 24.280\" W) to Evans Rd. (McKinley Bridge)",
+      "county": "Oscoda Co.",
+      "species": "Brook Trout, Brown Trout, Rainbow Trout",
+      "rule": "Fishing Season: open all year; Possession Season: last Sat. in April - Sep. 30 for Brook Trout and Brown Trout; open all year for Rainbow Trout; Tackle: artificial lures only; Daily Possession Limit: 2 trout with no more than 1 trout 18\" or greater; Minimum Size Limits: Brook Trout and Rainbow Trout \u2014 10\"; Brown Trout \u2014 18\". Mileage: 15.0 miles"
+    },
+    {
+      "water_body": "North Branch (Crawford Co.) from Sheep Ranch (T28N, R2W, S12; 44\u00b0 49' 40.470\" N/ 84\u00b0 29' 25.933\" W) to confluence with Mainstream",
+      "county": "Crawford Co.",
+      "species": "Brook Trout, Rainbow Trout",
+      "rule": "Fishing Season: open all year; Possession Season: last Sat. in April - Sep. 30 for Brook Trout and Brown Trout; open all year for Rainbow Trout; Tackle: artificial flies only; Daily Possession Limit: 2 trout with no more than 1 trout 18\" or greater; Minimum Size Limits: Brook Trout and Rainbow Trout \u2014 10\"; Brown Trout \u2014 18\". Mileage: 20.7 miles"
+    },
+    {
+      "water_body": "South Branch (Crawford Co.) from Chase Bridge Rd. (Chase Bridge) to Lower High Banks (T25N, R2W, S13; 44\u00b0 33' 49.735\" N/ 84\u00b0 29' 59.107\" W)",
+      "county": "Crawford Co.",
+      "species": "Brook Trout, Rainbow Trout",
+      "rule": "Fishing Season: open all year; Possession Season: closed all year; except for children under 12 the possession season is open all year; Tackle: artificial flies only; Daily Possession Limit: zero trout; except children under 12 may keep 1 trout; Size Limits: for children under 12 there is an 8-inch minimum size limit and a 12-inch maximum size limit for trout. Mileage: 4.3 miles"
+    },
+    {
+      "water_body": "Mainstream (Crawford Co.) from Mainline (T26N, R3E, S7; 44\u00b0 39' 40.550\" N/ 84\u00b0 24.280\" W) to Evans Rd. (McKinley Bridge)",
+      "county": "Crawford Co.",
+      "species": "Brook Trout, Brown Trout, Rainbow Trout",
+      "rule": "Fishing Season: open all year; Possession Season: last Sat. in April - Sep. 30 for Brook Trout and Brown Trout; open all year for Rainbow Trout; Tackle: artificial lures only; Daily Possession Limit: 2 trout with no more than 1 trout 18\" or greater; Minimum Size Limits: Brook Trout and Rainbow Trout \u2014 10\"; Brown Trout \u2014 18\". Mileage: 15.0 miles"
+    },
+    {
+      "water_body": "Mainstream (Oscoda Co.) from Mainline (T26N, R3E, S7; 44\u00b0 39' 40.550\" N/ 84\u00b0 24.280\" W) to Evans Rd. (McKinley Bridge)",
+      "county": "Oscoda Co.",
+      "species": "Brook Trout, Brown Trout, Rainbow Trout",
+      "rule": "Fishing Season: open all year; Possession Season: last Sat. in April - Sep. 30 for Brook Trout and Brown Trout; open all year for Rainbow Trout; Tackle: artificial lures only; Daily Possession Limit: 2 trout with no more than 1 trout 18\" or greater; Minimum Size Limits: Brook Trout and Rainbow Trout \u2014 10\"; Brown Trout \u2014 18\". Mileage: 15.0 miles"
+    },
+    {
+      "water_body": "Black River",
+      "county": "Otsego and Montmorency Cos.",
+      "species": "Brook Trout and Rainbow Trout",
+      "rule": "From Oct. 1 \u2013 the Fri. before the last Sat. in April, this reach of stream shall be managed under gear restricted regulations as follows: Fishing Season: Oct. 1 \u2013 the Fri. before the last Sat. in April; Possession Season: closed; except for children under 12 the possession season is open; Tackle: artificial flies only; Daily Possession Limit: zero trout; except children under 12 may keep 1 trout; Size Limits: for children under 12 there is an 8-inch minimum size limit and a 12-inch maximum size limit for all trout."
+    },
+    {
+      "water_body": "Black River",
+      "county": "Otsego and Montmorency Cos.",
+      "species": "Brown Trout",
+      "rule": "From Oct. 1 \u2013 the Fri. before the last Sat. in April, this reach of stream shall be managed under gear restricted regulations as follows: Fishing Season: Oct. 1 \u2013 the Fri. before the last Sat. in April; Possession Season: closed; except for children under 12 the possession season is open; Tackle: artificial flies only; Daily Possession Limit: zero trout; except children under 12 may keep 1 trout; Size Limits: for children under 12 there is an 8-inch minimum size limit and a 12-inch maximum size limit for all trout."
+    },
+    {
+      "water_body": "Cooks Run",
+      "county": "Iron Co.",
+      "species": "Brook Trout",
+      "rule": "From the last Sat. in April \u2013 Sep. 30, this reach of stream shall be managed under Type 2 regulations, except the minimum size limit for Brook Trout is 7\"."
+    },
+    {
+      "water_body": "Cooks Run",
+      "county": "Iron Co.",
+      "species": "Brook Trout",
+      "rule": "From Oct. 1 \u2013 the Fri. before the last Sat. in April, this reach of stream shall be managed under gear restricted regulations as follows: Fishing Season: Oct. 1 \u2013 the Fri. before the last Sat. in April; Possession Season: closed; except for children under 12 the possession season is open; Tackle: artificial flies only; Daily Possession Limit: zero trout; except children under 12 may keep 1 trout; Size Limits: for children under 12 there is an 8-inch minimum size limit and a 12-inch maximum size limit for all trout."
+    },
+    {
+      "water_body": "Huron River",
+      "county": "Oakland Co.",
+      "species": "Brook Trout and Rainbow Trout",
+      "rule": "From the last Sat. in April \u2013 Sep. 30, this reach of stream shall be managed under Type 1 regulations."
+    },
+    {
+      "water_body": "Huron River",
+      "county": "Oakland Co.",
+      "species": "Brown Trout",
+      "rule": "From the last Sat. in April \u2013 Sep. 30, this reach of stream shall be managed under Type 1 regulations."
+    },
+    {
+      "water_body": "Huron River",
+      "county": "Oakland Co.",
+      "species": "Brook Trout and Rainbow Trout",
+      "rule": "From April 1 \u2013 the Fri. before the last Sat. in April, this reach of stream shall be managed under gear restricted regulations as follows: Fishing Season: April 1 \u2013 the Fri. before the last Sat. in April; Possession Season: closed; except for children under 12 the possession season is open; Tackle: artificial flies only; Daily Possession Limit: zero trout; except children under 12 may keep 1 trout; Size Limits: for children under 12 there is an 8-inch minimum size limit and a 12-inch maximum size limit for all trout."
+    },
+    {
+      "water_body": "Huron River",
+      "county": "Oakland Co.",
+      "species": "Brown Trout",
+      "rule": "From April 1 \u2013 the Fri. before the last Sat. in April, this reach of stream shall be managed under gear restricted regulations as follows: Fishing Season: April 1 \u2013 the Fri. before the last Sat. in April; Possession Season: closed; except for children under 12 the possession season is open; Tackle: artificial flies only; Daily Possession Limit: zero trout; except children under 12 may keep 1 trout; Size Limits: for children under 12 there is an 8-inch minimum size limit and a 12-inch maximum size limit for all trout."
+    },
+    {
+      "water_body": "Little Manistee River",
+      "county": "Lake Co.",
+      "species": "Brook Trout and Brown Trout",
+      "rule": "Fishing Season: April 1 \u2013 Dec. 31; Possession Season: last Sat. in April \u2013 Sep. 30 for Brook Trout and Brown Trout; open April 1 \u2013 Dec. 31 for all other trout and salmon; Tackle: artificial flies only; Daily Possession Limit: 2 fish, any combination of trout and salmon; Minimum Size Limits: Brown Trout \u2013 15\"; all other trout and salmon \u2013 10\"."
+    },
+    {
+      "water_body": "Manistee River",
+      "county": "Crawford Co.",
+      "species": "Brook Trout and Rainbow Trout",
+      "rule": "Fishing Season: open all year; Possession Season: last Sat. in April \u2013 Sep. 30 for Brook Trout and Brown Trout; open all year for Rainbow Trout; Tackle: artificial flies only; Daily Possession Limit: 2 trout; with no more than 1 trout 18\" or greater; Minimum Size Limits: Brook Trout and Rainbow Trout \u2013 10\"; Brown Trout \u2013 18\"."
+    },
+    {
+      "water_body": "Manistee River",
+      "county": "Crawford Co.",
+      "species": "Brown Trout",
+      "rule": "Fishing Season: open all year; Possession Season: last Sat. in April \u2013 Sep. 30 for Brook Trout and Brown Trout; open all year for Rainbow Trout; Tackle: artificial flies only; Daily Possession Limit: 2 trout; with no more than 1 trout 18\" or greater; Minimum Size Limits: Brook Trout and Rainbow Trout \u2013 10\"; Brown Trout \u2013 18\"."
+    },
+    {
+      "water_body": "Fox River",
+      "county": "Schoolcraft Co.",
+      "species": "Brook Trout and Rainbow Trout",
+      "rule": "From the last Sat. in April \u2013 Sep. 30, this reach of stream shall be managed under Type 1 regulations."
+    },
+    {
+      "water_body": "Paint Creek",
+      "county": "Oakland Co.",
+      "species": "all trout",
+      "rule": "Fishing Season: last Sat. in April \u2013 Sep. 30; Possession Season: last Sat. in April \u2013 Sep. 30; Tackle: artificial lures only; Daily Possession Limit: 2 trout; Minimum Size Limit: all trout \u2014 14\"; Mileage: 5.0 miles."
+    },
+    {
+      "water_body": "Paint River",
+      "county": "Iron Co.",
+      "species": "Rainbow Trout",
+      "rule": "Fishing Season: Sep. 1 \u2013 the Fri. before the last Sat. in April; Possession Season: Sep. 1 \u2013 the Fri. before the last Sat. in April; Daily Possession Limit: 1 Rainbow Trout; 0 Brook Trout; 0 Brown Trout; Size Limits: Rainbow Trout \u2014 10\"."
+    },
+    {
+      "water_body": "Paint River",
+      "county": "Iron Co.",
+      "species": "Brook Trout",
+      "rule": "Fishing Season: Oct. 1 \u2013 the Fri. before the last Sat. in April; Possession Season: closed; except for children under 12 the possession season is open; Tackle: artificial flies only; Daily Possession Limit: zero trout; except children under 12 may keep 1 trout; Size Limits: for children under 12 there is an 8-inch minimum size limit and a 12-inch maximum size limit for all trout."
+    },
+    {
+      "water_body": "Paint River",
+      "county": "Iron Co.",
+      "species": "Brown Trout",
+      "rule": "Fishing Season: Oct. 1 \u2013 the Fri. before the last Sat. in April; Possession Season: closed; except for children under 12 the possession season is open; Tackle: artificial flies only; Daily Possession Limit: zero trout and salmon; except children under 12 may keep 1 trout or salmon; Size Limits: for children under 12 there is an 8-inch minimum size limit and a 12-inch maximum size limit for all trout and salmon."
+    },
+    {
+      "water_body": "Pigeon River",
+      "county": "Cheboygan and Otsego Cos.",
+      "species": "all salmon and Rainbow Trout",
+      "rule": "Fishing Season: open all year; Possession Season: last Sat. in April \u2013 Sep. 30 for Brook Trout and Brown Trout; open all year for Rainbow Trout; Tackle: artificial lures only; Daily Possession Limit: 2 trout; with no more than 1 Brown Trout; Minimum Size Limits: Brook Trout and Rainbow Trout \u2014 10\"; Brown Trout \u2014 12\"."
+    },
+    {
+      "water_body": "Pigeon River",
+      "county": "Cheboygan and Otsego Cos.",
+      "species": "all trout",
+      "rule": "Fishing Season: open all year; Possession Season: closed all year; except for children under 12 the possession season is open all year; Tackle: artificial flies only; Daily Possession Limit: zero trout and salmon; except children under 12 may keep 1 trout or salmon; Size Limits: for children under 12 there is an 8-inch minimum size limit and a 12-inch maximum size limit for all trout and salmon."
+    },
+    {
+      "water_body": "Rock River",
+      "county": "Alger",
+      "species": "Trout",
+      "rule": "Closed to Fishing - April 1 - Jun. 30 between dam and its downstream-most foot bridge located downstream from M-28 in T47N, R21W, S15."
+    },
+    {
+      "water_body": "Swan Creek",
+      "county": "Alpena",
+      "species": "Trout",
+      "rule": "On Swan Creek from mouth upstream to the dam at 118th Ave. it shall be unlawful to use other than one single-pointed unweighted hook measuring 1/2\" or less from point to shank."
+    },
+    {
+      "water_body": "Torch River",
+      "county": "Alpena",
+      "species": "Trout",
+      "rule": "From May 1 \u2013 July 1 on Torch River from the Crystal Beach Rd Bridge downstream to Lake Skegemog including Rapid River up to Aarwood Rd Bridge it shall be unlawful to use other than one single-pointed unweighted hook measuring 1/2-inch or less from point to shank."
+    },
+    {
+      "water_body": "Betsie River Homestead Dam",
+      "county": "Benzie",
+      "species": "Rainbow Trout",
+      "rule": "Year-round \u2014 the daily possession limit shall not include more than one (1) Rainbow Trout."
+    },
+    {
+      "water_body": "Betsie River Homestead Dam",
+      "county": "Benzie",
+      "species": "Rainbow Trout",
+      "rule": "SC - Closed to Fishing \u2014 Betsie River Homestead Dam: Nov. 16 \u2013 July 31 within 100 ft. of the lamprey barrier and fish passage facility."
+    },
+    {
+      "water_body": "Betsie River Homestead Dam",
+      "county": "Benzie",
+      "species": "Rainbow Trout",
+      "rule": "SC - Closed to River Fishing \u2014 Betsie River Homestead Dam: Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "Platte River",
+      "county": "Benzie Co.",
+      "species": "Rainbow Trout",
+      "rule": "The daily possession limit shall not include more than one (1) Rainbow Trout."
+    },
+    {
+      "water_body": "Platte River",
+      "county": "Benzie Co.",
+      "species": "Rainbow Trout",
+      "rule": "It shall be unlawful to use other than one single-pointed unweighted hook measuring 1/2\" or less from point to shank."
+    },
+    {
+      "water_body": "Platte River",
+      "county": "Benzie Co.",
+      "species": "Rainbow Trout",
+      "rule": "SC - Closed to Fishing - within 300 ft. of the upper (hatchery) weir infrastructure whenever weir is in place."
+    },
+    {
+      "water_body": "Platte River",
+      "county": "Benzie Co.",
+      "species": "Rainbow Trout",
+      "rule": "SC - Closed to Fishing - whenever weir is in place within 300 ft. of the lower weir."
+    },
+    {
+      "water_body": "Platte River",
+      "county": "Benzie Co.",
+      "species": "Rainbow Trout",
+      "rule": "SC - Closed to Fishing - Jan. 1 - March 31 from US-31 bridge at Veteran's Park downstream to Platte Lake."
+    },
+    {
+      "water_body": "Blue Creek",
+      "county": "Berrien Co.",
+      "species": "Rainbow Trout",
+      "rule": "SC - Closed to Fishing - within 300 ft. of the upper (hatchery) weir infrastructure whenever weir is in place."
+    },
+    {
+      "water_body": "Blue Creek",
+      "county": "Berrien Co.",
+      "species": "Rainbow Trout",
+      "rule": "SC - Closed to Fishing - whenever weir is in place within 300 ft. of the lower weir."
+    },
+    {
+      "water_body": "Blue Creek",
+      "county": "Berrien Co.",
+      "species": "Rainbow Trout",
+      "rule": "SC - Closed to Fishing - Jan. 1 - March 31 from US-31 bridge at Veteran's Park downstream to Platte Lake."
+    },
+    {
+      "water_body": "Dowagiac River (including Dowagiac Drain)",
+      "county": "Berrien Co.",
+      "species": "Rainbow Trout",
+      "rule": "SC - Closed to Fishing - within 300 ft. of the upper (hatchery) weir infrastructure whenever weir is in place."
+    },
+    {
+      "water_body": "Dowagiac River (including Dowagiac Drain)",
+      "county": "Berrien Co.",
+      "species": "Rainbow Trout",
+      "rule": "SC - Closed to Fishing - whenever weir is in place within 300 ft. of the lower weir."
+    },
+    {
+      "water_body": "Dowagiac River (including Dowagiac Drain)",
+      "county": "Berrien Co.",
+      "species": "Rainbow Trout",
+      "rule": "SC - Closed to Fishing - Jan. 1 - March 31 from US-31 bridge at Veteran's Park downstream to Platte Lake."
+    },
+    {
+      "water_body": "St. Joseph River",
+      "county": "Berrien Co.",
+      "species": "Rainbow Trout",
+      "rule": "SC - Closed to Fishing - within 300 ft. of the upper (hatchery) weir infrastructure whenever weir is in place."
+    },
+    {
+      "water_body": "St. Joseph River",
+      "county": "Berrien Co.",
+      "species": "Rainbow Trout",
+      "rule": "SC - Closed to Fishing - whenever weir is in place within 300 ft. of the lower weir."
+    },
+    {
+      "water_body": "St. Joseph River",
+      "county": "Berrien Co.",
+      "species": "Rainbow Trout",
+      "rule": "SC - Closed to Fishing - Jan. 1 - March 31 from US-31 bridge at Veteran's Park downstream to Platte Lake."
+    },
+    {
+      "water_body": "Bear River",
+      "county": "Branch Co.",
+      "species": "Rainbow Trout",
+      "rule": "It shall be unlawful to use other than one single-pointed unweighted hook measuring 1/2\" or less from point to shank."
+    },
+    {
+      "water_body": "Medusa Creek",
+      "species": "Trout",
+      "rule": "SC - Closed to Fishing \u2014 whenever weir is in place. Tributary to L. Michigan (T34N, R8W, S28) and including an area of L. Michigan in a radius of 100 ft from the mouth of Medusa Creek."
+    },
+    {
+      "water_body": "Bear River",
+      "county": "Emmet",
+      "species": "Trout",
+      "rule": "On the Bear River, from the northern edge of foot bridge north of Lake Street Dam (T34N, R5W, S6) it shall be unlawful to use other than one single-pointed unweighted hook measuring 1/2\" or less from point to shank."
+    },
+    {
+      "water_body": "Boardman River",
+      "county": "null",
+      "species": "null",
+      "rule": "SC - Closed to Fishing - Whenever weir is in place from the downstream side of the Front Street Bridge to the upstream side of the pedestrian bridge in the vicinity of the Boardman River weir in Traverse City."
+    },
+    {
+      "water_body": "East Branch Au Gres River (Whitney Drain)",
+      "county": "null",
+      "species": "null",
+      "rule": "SC - Closed to Fishing \u2014 Dec. 1 \u2013 Friday before last Saturday in April between DNR lamprey weir and Legget Road (T21N, R6E, S10)."
+    },
+    {
+      "water_body": "Sturgeon River",
+      "county": "null",
+      "species": "null",
+      "rule": "SC - Closed to Fishing \u2014 April 1 \u2013 June 30 from the Prickett Dam downstream to mouth of Clear Creek (T50N, R35W, S12)."
+    },
+    {
+      "water_body": "Pine River",
+      "county": "null",
+      "species": "null",
+      "rule": "SC - Closed to Fishing \u2014 Dec. 1 \u2013 Friday before last Saturday in April between DNR lamprey weir and Legget Road (T21N, R6E, S10)."
+    },
+    {
+      "water_body": "Tawas River",
+      "county": "null",
+      "species": "null",
+      "rule": "SC - Closed to Fishing \u2014 Dec. 1 \u2013 Friday before last Saturday in April between DNR lamprey weir and Legget Road (T21N, R6E, S10)."
+    },
+    {
+      "water_body": "Van Etten Creek",
+      "county": "null",
+      "species": "null",
+      "rule": "SC - Closed to Fishing \u2014 Dec. 1 \u2013 Friday before last Saturday in April between DNR lamprey weir and Legget Road (T21N, R6E, S10)."
+    },
+    {
+      "water_body": "Fish Creek",
+      "county": "null",
+      "species": "null",
+      "rule": "SC - Closed to Fishing \u2014 Dec. 1 \u2013 Friday before last Saturday in April between DNR lamprey weir and Legget Road (T21N, R6E, S10)."
+    },
+    {
+      "water_body": "Prairie Creek",
+      "county": "null",
+      "species": "null",
+      "rule": "SC - Closed to Fishing \u2014 Dec. 1 \u2013 Friday before last Saturday in April between DNR lamprey weir and Legget Road (T21N, R6E, S10)."
+    },
+    {
+      "water_body": "Sebewa Creek and Tributaries",
+      "county": "null",
+      "species": "null",
+      "rule": "SC - Closed to Fishing \u2014 Dec. 1 \u2013 Friday before last Saturday in April between DNR lamprey weir and Legget Road (T21N, R6E, S10)."
+    },
+    {
+      "water_body": "Au Sable River Mainstream",
+      "county": "null",
+      "species": "null",
+      "rule": "SC - Closed to Fishing \u2014 Dec. 1 \u2013 Friday before last Saturday in April between DNR lamprey weir and Legget Road (T21N, R6E, S10)."
+    },
+    {
+      "water_body": "Au Sable River Mainstream",
+      "county": "null",
+      "species": "null",
+      "rule": "SC - Closed to Fishing \u2014 Dec. 1 \u2013 Friday before last Saturday in April between DNR lamprey weir and Legget Road (T21N, R6E, S10)."
+    },
+    {
+      "water_body": "Torch River",
+      "county": "Kent",
+      "species": "Trout",
+      "rule": "from May 1 \u2013 July 1, on Torch River from the Crystal Beach Rd Bridge downstream to Lake Skegemog including Rapid River up to Aarwood Rd Bridge it shall be unlawful to use other than one single-pointed unweighted hook measuring \u00bd-inch or less from point to shank."
+    },
+    {
+      "water_body": "Torch River",
+      "county": "Kent",
+      "species": "Trout",
+      "rule": "from May 1 \u2013 July 1, on Torch River from the Crystal Beach Rd Bridge downstream to Lake Skegemog including Rapid River up to Aarwood Rd Bridge it shall be unlawful to use other than one single-pointed unweighted hook measuring \u00bd-inch or less from point to shank."
+    },
+    {
+      "water_body": "Little Manistee River",
+      "county": "Manistee",
+      "species": "Rainbow Trout",
+      "rule": "SC - Closed to Fishing \u2014 Jan. 1 \u2013 Mar. 31 from a point 300 ft. upstream of the DNR weir to Spencer's Bridge."
+    },
+    {
+      "water_body": "Little Manistee River",
+      "county": "Manistee",
+      "species": "Rainbow Trout",
+      "rule": "Year-round \u2014 from Johnson Rd downstream to 300 ft above the Little Manistee River Weir: the daily possession limit shall not include more than one (1) Rainbow Trout."
+    },
+    {
+      "water_body": "Big Glen Lake",
+      "county": "Leelanau",
+      "species": "Rainbow Trout",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "North Lake Leelanau",
+      "county": "Leelanau",
+      "species": "Rainbow Trout",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "Pere Marquette River",
+      "county": "Leelanau",
+      "species": "Rainbow Trout",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "Pere Marquette River",
+      "county": "Leelanau",
+      "species": "Rainbow Trout",
+      "rule": "Year-round \u2014 the daily possession limit shall not include more than one (1) Rainbow Trout."
+    },
+    {
+      "water_body": "Spring Mill Pond (Island Lake Recreation Area)",
+      "county": "Livingston",
+      "species": "Trout",
+      "rule": "No fishing March 15 \u2013 March 31. Catch-and-release fishing for trout - artificial lures only - April 1 \u2013 the Fri. before the last Sat. in April; from the last Sat. in April \u2013 March 14, 5 fish limit, 8-inch minimum size limit, no more than 3 fish 15\" or larger, artificial and natural baits may be used."
+    },
+    {
+      "water_body": "Little Manistee River",
+      "county": "null",
+      "species": "Rainbow Trout",
+      "rule": "SC - Closed to Fishing \u2014 Sep. 1 \u2013 Nov. 14 and Jan. 1 \u2013 March 31 from a point 300 feet downstream from the DNR weir in T21N, R16W, S25 down to the boundary with Manistee Lake, which is defined as the power line crossing downstream of Stronach Road Bridge (also referred to as Water Street on some maps)."
+    },
+    {
+      "water_body": "Little Manistee River",
+      "county": "null",
+      "species": "Rainbow Trout",
+      "rule": "SC - Closed to Fishing \u2014 Year-round within 300 feet of the DNR weir, T21N, R16W, S25."
+    },
+    {
+      "water_body": "Little Manistee River",
+      "county": "null",
+      "species": "Rainbow Trout",
+      "rule": "SC - Closed to Fishing \u2014 Jan. 1 \u2013 March 31 from a point 300 feet upstream of the DNR weir to Spencer's Bridge."
+    },
+    {
+      "water_body": "Little Manistee River",
+      "county": "null",
+      "species": "Rainbow Trout",
+      "rule": "Year-round \u2014 from Johnson Rd downstream to 300 feet above the Little Manistee River Weir the daily possession limit shall not include more than one (1) Rainbow Trout."
+    },
+    {
+      "water_body": "Bear Creek",
+      "county": "null",
+      "species": "Rainbow Trout",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "Betsie River",
+      "county": "null",
+      "species": "Rainbow Trout",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "Bowens Creek",
+      "county": "null",
+      "species": "Rainbow Trout",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "Manistee River",
+      "county": "null",
+      "species": "Rainbow Trout",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "Pine River",
+      "county": "null",
+      "species": "Rainbow Trout",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "Salmon-Trout River",
+      "county": "Mason",
+      "species": "Rainbow Trout",
+      "rule": "No fishing \u2014 Aug. 15 \u2013 the Friday before the last Saturday in April."
+    },
+    {
+      "water_body": "Big Sable River",
+      "county": "Mason",
+      "species": "Rainbow Trout",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "Big South Branch Pere Marquette River",
+      "county": "Mason",
+      "species": "Rainbow Trout",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "Little Manistee River",
+      "county": "Mason",
+      "species": "Rainbow Trout",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "Pentwater River and all tributaries",
+      "county": "Mason",
+      "species": "Rainbow Trout",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "Pere Marquette River",
+      "county": "Mason",
+      "species": "Rainbow Trout",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "Chippewa River",
+      "county": "Isabella Co.",
+      "species": "Walleye",
+      "rule": "SC - Closed to Fishing \u2014 March 16 \u2013 Fri. before last Sat. in April between Sanford Dam and the mouth of the Salt River (T15N, R1W, S24)."
+    },
+    {
+      "water_body": "Tittabawassee River",
+      "county": "Midland Co.",
+      "species": "Walleye",
+      "rule": "SC - Closed to Fishing \u2014 March 16 \u2013 Fri. before last Sat. in April between the Dow Dam and Gordonville Bridge (T13N, R2E, S1)."
+    },
+    {
+      "water_body": "Black River",
+      "county": "Montmorency-Oscoda Co.",
+      "species": "Walleye",
+      "rule": "N/A"
+    },
+    {
+      "water_body": "Hunt Creek",
+      "county": "Montmorency-Oscoda Co.",
+      "species": "Walleye",
+      "rule": "Hunt Creek (T29N, R3E) East Fish, West Fish and Middle Fish lakes, and 2.4 miles of Hunt Creek from the Section Z bulkhead south to the Montmorency-Oscoda Co. line, and all of Fuller Creek, in all Sections 25\u201327 and 34\u201336 is closed to fishing."
+    },
+    {
+      "water_body": "Big South Branch Pere Marquette River",
+      "county": "Newaygo",
+      "species": "Rainbow Trout",
+      "rule": "The daily possession limit shall not include more than one (1) Rainbow Trout."
+    },
+    {
+      "water_body": "Big South Branch Pere Marquette River",
+      "county": "Newaygo",
+      "species": "Rainbow Trout",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "Muskegon River",
+      "county": "Muskegon",
+      "species": "Rainbow Trout",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "Huron River",
+      "county": "Oakland",
+      "species": "Rainbow Trout",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "Paint Creek",
+      "county": "Oakland",
+      "species": "Rainbow Trout",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "White Lake",
+      "county": "Newaygo",
+      "species": "Rainbow Trout",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "North Branch Pentwater River",
+      "county": "null",
+      "species": "Rainbow Trout",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "North Branch White River",
+      "county": "null",
+      "species": "Rainbow Trout",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "Pentwater River",
+      "county": "null",
+      "species": "Rainbow Trout",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "White River",
+      "county": "null",
+      "species": "Rainbow Trout",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "Firesteel River",
+      "county": "null",
+      "species": "null",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "Little Iron River",
+      "county": "null",
+      "species": "null",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "Middle Branch Ontonagon River",
+      "county": "null",
+      "species": "null",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "Misery River",
+      "county": "null",
+      "species": "null",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "West Branch Big Iron River",
+      "county": "null",
+      "species": "null",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "West Branch Ontonagon River",
+      "county": "null",
+      "species": "null",
+      "rule": "Special Artificial Lure Regulations: apply Aug. 1 \u2013 Nov. 15, see p. 8."
+    },
+    {
+      "water_body": "South Branch Black River and all Tributaries upstream of Breedsville (Mill Str.)",
+      "county": "null",
+      "species": "null",
+      "rule": "It shall be unlawful to use other than one single-pointed unweighted hook measuring 1/2\" or less from point to shank."
+    },
+    {
+      "water_body": "Lake St. Clair",
+      "county": "null",
+      "species": "null",
+      "rule": "Shanties placed on the first Sunday after February 1 shall be removed by March 1. Shanties placed on the first Sunday after February 1 shall be removed by March 1."
+    },
+    {
+      "water_body": "Upper Peninsula",
+      "county": "null",
+      "species": "null",
+      "rule": "Persons placing a shanty on the waters of the Upper Peninsula shall remove the shanty by midnight of March 31 each year."
+    },
+    {
+      "water_body": "Michigan-Wisconsin boundary waters",
+      "county": "null",
+      "species": "null",
+      "rule": "Persons placing a shanty on Michigan-Wisconsin boundary waters shall remove the shanty by midnight of March 15 each year."
+    }
+  ]
+}
